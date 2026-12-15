@@ -2,150 +2,59 @@
   "scale": 3,
   "variants": [
     {
-      "name": "medium-12",
-      "size": 12.0,
-      "weight": "medium",
+      "name": "bold-12.2-tr08",
+      "size": 12.2,
+      "weight": "bold",
+      "tracking": -0.8,
       "maxWidth": 92.67
     },
     {
-      "name": "bold-12.2",
+      "name": "bold-12.2-tr10",
       "size": 12.2,
       "weight": "bold",
-      "maxWidth": 92.67
+      "tracking": -1.0,
+      "maxWidth": 90.0
+    },
+    {
+      "name": "bold-12.2-tr12",
+      "size": 12.2,
+      "weight": "bold",
+      "tracking": -1.2,
+      "maxWidth": 88.0
+    },
+    {
+      "name": "bold-12.2-tr14",
+      "size": 12.2,
+      "weight": "bold",
+      "tracking": -1.4,
+      "maxWidth": 86.0
+    },
+    {
+      "name": "bold-12.2-tk9267",
+      "size": 12.2,
+      "weight": "bold",
+      "maxWidth": 92.67,
+      "tighten": true
+    },
+    {
+      "name": "bold-12.2-tk88",
+      "size": 12.2,
+      "weight": "bold",
+      "maxWidth": 88.0,
+      "tighten": true
+    },
+    {
+      "name": "bold-12.2-tk84",
+      "size": 12.2,
+      "weight": "bold",
+      "maxWidth": 84.0,
+      "tighten": true
     }
   ],
   "items": [
     {
-      "id": "ha657f3d753",
-      "text": "しゃべろぐ"
-    },
-    {
-      "id": "hf1b591c183",
-      "text": "ぼくのもじ"
-    },
-    {
-      "id": "h379d23e5a4",
-      "text": "ponPhoto"
-    },
-    {
-      "id": "h4064107a23",
-      "text": "こども作品展"
-    },
-    {
       "id": "h0824905518",
       "text": "こども年間スケジュール"
-    },
-    {
-      "id": "h65d1adf001",
-      "text": "こどもサイズ帳"
-    },
-    {
-      "id": "hf2fbd87b87",
-      "text": "きろくタウン"
-    },
-    {
-      "id": "hfceb44adea",
-      "text": "setlog"
-    },
-    {
-      "id": "hfa17da3128",
-      "text": "Dot It"
-    },
-    {
-      "id": "h02f29dd951",
-      "text": "Birthdays"
-    },
-    {
-      "id": "hf303f9a15c",
-      "text": "tone"
-    },
-    {
-      "id": "ha67b79ede4",
-      "text": "Platen"
-    },
-    {
-      "id": "hb9c3f00374",
-      "text": "DayCity"
-    },
-    {
-      "id": "hdef36b726e",
-      "text": "Pool"
-    },
-    {
-      "id": "h3f6be8f004",
-      "text": "Nurio"
-    },
-    {
-      "id": "h101f7f20ba",
-      "text": "MyDooors"
-    },
-    {
-      "id": "h2aba778a56",
-      "text": "daplit"
-    },
-    {
-      "id": "h6042e37a49",
-      "text": "Themify"
-    },
-    {
-      "id": "hc77e0483db",
-      "text": "Widgets SD"
-    },
-    {
-      "id": "hcbc4df319a",
-      "text": "Sticky Board"
-    },
-    {
-      "id": "haaf980fe62",
-      "text": "Pet Album"
-    },
-    {
-      "id": "h30c0893aa3",
-      "text": "ぺとふる"
-    },
-    {
-      "id": "hcb74549ae6",
-      "text": "しっぽ"
-    },
-    {
-      "id": "hb042f1e4a9",
-      "text": "LEAPS"
-    },
-    {
-      "id": "h7db9477a0a",
-      "text": "52 旅行記録"
-    },
-    {
-      "id": "h5f9b43c270",
-      "text": "ポケット旅行記"
-    },
-    {
-      "id": "h0e3ea802f6",
-      "text": "mogmog"
-    },
-    {
-      "id": "h81e1cddfcb",
-      "text": "ごはん日記"
-    },
-    {
-      "id": "h245238bb39",
-      "text": "SnapDish"
-    },
-    {
-      "id": "hdb32e1e303",
-      "text": "推シラセ"
-    },
-    {
-      "id": "hb1011867f6",
-      "text": "MeMory"
-    },
-    {
-      "id": "hb57a48d518",
-      "text": "推し活ログ"
-    },
-    {
-      "id": "h9ce59674a1",
-      "text": "ぷりーる"
     }
   ]
 }
