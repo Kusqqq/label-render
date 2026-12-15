@@ -2,15 +2,9 @@
   "scale": 3,
   "variants": [
     {
-      "name": "medium-12.2",
-      "size": 12.2,
+      "name": "medium-12",
+      "size": 12.0,
       "weight": "medium",
-      "maxWidth": 92.67
-    },
-    {
-      "name": "semibold-12.2",
-      "size": 12.2,
-      "weight": "semibold",
       "maxWidth": 92.67
     },
     {
@@ -18,153 +12,140 @@
       "size": 12.2,
       "weight": "bold",
       "maxWidth": 92.67
-    },
-    {
-      "name": "semibold-12.2-free",
-      "size": 12.2,
-      "weight": "semibold"
     }
   ],
   "items": [
     {
-      "id": "b01",
+      "id": "ha657f3d753",
       "text": "しゃべろぐ"
     },
     {
-      "id": "b02",
+      "id": "hf1b591c183",
       "text": "ぼくのもじ"
     },
     {
-      "id": "b03",
+      "id": "h379d23e5a4",
       "text": "ponPhoto"
     },
     {
-      "id": "b04",
+      "id": "h4064107a23",
       "text": "こども作品展"
     },
     {
-      "id": "b05",
+      "id": "h0824905518",
       "text": "こども年間スケジュール"
     },
     {
-      "id": "b06",
+      "id": "h65d1adf001",
       "text": "こどもサイズ帳"
     },
     {
-      "id": "b07",
+      "id": "hf2fbd87b87",
       "text": "きろくタウン"
     },
     {
-      "id": "b08",
+      "id": "hfceb44adea",
       "text": "setlog"
     },
     {
-      "id": "b09",
+      "id": "hfa17da3128",
       "text": "Dot It"
     },
     {
-      "id": "b10",
+      "id": "h02f29dd951",
       "text": "Birthdays"
     },
     {
-      "id": "b11",
+      "id": "hf303f9a15c",
       "text": "tone"
     },
     {
-      "id": "b12",
+      "id": "ha67b79ede4",
       "text": "Platen"
     },
     {
-      "id": "b13",
+      "id": "hb9c3f00374",
       "text": "DayCity"
     },
     {
-      "id": "b14",
+      "id": "hdef36b726e",
       "text": "Pool"
     },
     {
-      "id": "b15",
+      "id": "h3f6be8f004",
       "text": "Nurio"
     },
     {
-      "id": "b16",
+      "id": "h101f7f20ba",
       "text": "MyDooors"
     },
     {
-      "id": "b17",
+      "id": "h2aba778a56",
       "text": "daplit"
     },
     {
-      "id": "b18",
+      "id": "h6042e37a49",
       "text": "Themify"
     },
     {
-      "id": "b19",
+      "id": "hc77e0483db",
       "text": "Widgets SD"
     },
     {
-      "id": "b20",
+      "id": "hcbc4df319a",
       "text": "Sticky Board"
     },
     {
-      "id": "b21",
+      "id": "haaf980fe62",
       "text": "Pet Album"
     },
     {
-      "id": "b22",
+      "id": "h30c0893aa3",
       "text": "ぺとふる"
     },
     {
-      "id": "b23",
+      "id": "hcb74549ae6",
       "text": "しっぽ"
     },
     {
-      "id": "b24",
+      "id": "hb042f1e4a9",
       "text": "LEAPS"
     },
     {
-      "id": "b25",
+      "id": "h7db9477a0a",
       "text": "52 旅行記録"
     },
     {
-      "id": "b26",
+      "id": "h5f9b43c270",
       "text": "ポケット旅行記"
     },
     {
-      "id": "b27",
+      "id": "h0e3ea802f6",
       "text": "mogmog"
     },
     {
-      "id": "b28",
+      "id": "h81e1cddfcb",
       "text": "ごはん日記"
     },
     {
-      "id": "b29",
+      "id": "h245238bb39",
       "text": "SnapDish"
     },
     {
-      "id": "b30",
+      "id": "hdb32e1e303",
       "text": "推シラセ"
     },
     {
-      "id": "b31",
+      "id": "hb1011867f6",
       "text": "MeMory"
     },
     {
-      "id": "b32",
+      "id": "hb57a48d518",
       "text": "推し活ログ"
     },
     {
-      "id": "b33",
+      "id": "h9ce59674a1",
       "text": "ぷりーる"
-    },
-    {
-      "id": "b34",
-      "text": "こども年間スケ…"
-    },
-    {
-      "id": "b35",
-      "text": "こども年間スケジ…"
     }
   ]
 }

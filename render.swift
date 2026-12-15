@@ -36,7 +36,13 @@ for v in spec.variants {
         // Tail truncation with an ellipsis, like a one-line label that is too wide.
         var truncated = false
         if let mw = v.maxWidth, CTLineGetTypographicBounds(line, nil, nil, nil) > mw {
-            let token = CTLineCreateWithAttributedString(NSAttributedString(string: "\u{2026}", attributes: attrs))
+            // Japanese text gets the ellipsis from the Japanese font (dots at mid height), as on iOS.
+            var tokenAttrs = attrs
+            if item.text.unicodeScalars.contains(where: { $0.value >= 0x3040 && $0.value <= 0x9FFF }) {
+                let jp: CTFont = CTFontCreateForString(font as CTFont, "\u{3042}" as CFString, CFRange(location: 0, length: 1))
+                tokenAttrs[.font] = jp as NSFont
+            }
+            let token = CTLineCreateWithAttributedString(NSAttributedString(string: "\u{2026}", attributes: tokenAttrs))
             if let t = CTLineCreateTruncatedLine(line, mw, .end, token) {
                 line = t
                 truncated = true
