@@ -4,7 +4,7 @@ import AppKit
 import CoreText
 import Foundation
 
-struct Variant: Decodable { let name: String; let size: Double; let weight: String; let tracking: Double? }
+struct Variant: Decodable { let name: String; let size: Double; let weight: String; let tracking: Double?; let maxWidth: Double? }
 struct Item: Decodable { let id: String; let text: String }
 struct Spec: Decodable { let scale: Double; let variants: [Variant]; let items: [Item] }
 
@@ -32,7 +32,16 @@ for v in spec.variants {
             NSAttributedString.Key(kCTLanguageAttributeName as String): "ja",
         ]
         if let t = v.tracking { attrs[.kern] = CGFloat(t) }
-        let line = CTLineCreateWithAttributedString(NSAttributedString(string: item.text, attributes: attrs))
+        var line = CTLineCreateWithAttributedString(NSAttributedString(string: item.text, attributes: attrs))
+        // Tail truncation with an ellipsis, like a one-line label that is too wide.
+        var truncated = false
+        if let mw = v.maxWidth, CTLineGetTypographicBounds(line, nil, nil, nil) > mw {
+            let token = CTLineCreateWithAttributedString(NSAttributedString(string: "\u{2026}", attributes: attrs))
+            if let t = CTLineCreateTruncatedLine(line, mw, .end, token) {
+                line = t
+                truncated = true
+            }
+        }
         var ascent: CGFloat = 0
         var descent: CGFloat = 0
         var leading: CGFloat = 0
@@ -72,6 +81,7 @@ for v in spec.variants {
             "id": item.id, "variant": v.name, "text": item.text,
             "width": Double(width), "ascent": Double(ascent), "descent": Double(descent),
             "pad": Double(pad), "scale": spec.scale, "pixelWidth": pw, "pixelHeight": ph, "fonts": fonts,
+            "truncated": truncated,
         ])
     }
 }
