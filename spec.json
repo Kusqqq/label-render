@@ -1,0 +1,27 @@
+{
+  "scale": 3,
+  "variants": [
+    { "name": "regular-12", "size": 12, "weight": "regular" },
+    { "name": "medium-12", "size": 12, "weight": "medium" },
+    { "name": "semibold-12", "size": 12, "weight": "semibold" },
+    { "name": "medium-11", "size": 11, "weight": "medium" }
+  ],
+  "items": [
+    { "id": "a01", "text": "2人で脱出ゲーム" },
+    { "id": "a02", "text": "2人でワード人狼" },
+    { "id": "a03", "text": "以心伝心" },
+    { "id": "a04", "text": "Yappi" },
+    { "id": "a05", "text": "mogumogu" },
+    { "id": "a06", "text": "PKKP" },
+    { "id": "a07", "text": "あのあれ" },
+    { "id": "a08", "text": "Birthdays" },
+    { "id": "a09", "text": "Nurio" },
+    { "id": "a10", "text": "MyDooors" },
+    { "id": "a11", "text": "daplit" },
+    { "id": "a12", "text": "しゃべろぐ" },
+    { "id": "a13", "text": "ぼくのもじ" },
+    { "id": "a14", "text": "ponPhoto" },
+    { "id": "a15", "text": "こども作品展" },
+    { "id": "a16", "text": "ぷりーる" }
+  ]
+}

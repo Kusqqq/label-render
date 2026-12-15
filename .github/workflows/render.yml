@@ -1,0 +1,24 @@
+name: render
+on:
+  push:
+    paths: ["spec.json", "render.swift", ".github/workflows/render.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prefer Japanese glyphs
+        run: defaults write -g AppleLanguages '("ja-JP")'
+      - name: Render
+        run: swift render.swift spec.json out
+      - name: List system fonts
+        run: ls /System/Library/Fonts | grep -i -E "SFNS|SFCompact|Hiragino|ヒラギノ" > out/fonts.txt || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: labels
+          path: out
+          retention-days: 3
