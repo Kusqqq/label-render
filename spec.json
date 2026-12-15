@@ -17,24 +17,28 @@
   ],
   "items": [
     {
-      "id": "h0691ee83f4",
-      "text": "Paint Love"
+      "id": "he8a86d14e1",
+      "text": "推し好き"
     },
     {
-      "id": "h8b4e81a3c2",
-      "text": "WithCare"
+      "id": "hf2e52c8e00",
+      "text": "推しログ"
     },
     {
-      "id": "h4db1d202a4",
-      "text": "Cometto"
+      "id": "h614f75dfcd",
+      "text": "Oshicho"
     },
     {
-      "id": "ha79317e871",
-      "text": "lovelee"
+      "id": "hf73fc4350b",
+      "text": "推しイレ"
     },
     {
-      "id": "h76e1ab7a1d",
-      "text": "Orbit"
+      "id": "h74e229809b",
+      "text": "推しメモ手帳"
+    },
+    {
+      "id": "h7e1f2b3be5",
+      "text": "推しごよみ"
     }
   ]
 }
