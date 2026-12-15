@@ -2,53 +2,17 @@
   "scale": 3,
   "variants": [
     {
-      "name": "bold-12.2-tr08",
-      "size": 12.2,
-      "weight": "bold",
-      "tracking": -0.8,
-      "maxWidth": 92.67
-    },
-    {
-      "name": "bold-12.2-tr10",
-      "size": 12.2,
-      "weight": "bold",
-      "tracking": -1.0,
-      "maxWidth": 90.0
-    },
-    {
-      "name": "bold-12.2-tr12",
-      "size": 12.2,
-      "weight": "bold",
-      "tracking": -1.2,
-      "maxWidth": 88.0
-    },
-    {
-      "name": "bold-12.2-tr14",
-      "size": 12.2,
-      "weight": "bold",
-      "tracking": -1.4,
-      "maxWidth": 86.0
-    },
-    {
-      "name": "bold-12.2-tk9267",
-      "size": 12.2,
-      "weight": "bold",
+      "name": "medium-12",
       "maxWidth": 92.67,
-      "tighten": true
+      "size": 12.0,
+      "weight": "medium"
     },
     {
-      "name": "bold-12.2-tk88",
-      "size": 12.2,
-      "weight": "bold",
-      "maxWidth": 88.0,
-      "tighten": true
-    },
-    {
-      "name": "bold-12.2-tk84",
-      "size": 12.2,
-      "weight": "bold",
-      "maxWidth": 84.0,
-      "tighten": true
+      "name": "medium-12-tight",
+      "maxWidth": 90.0,
+      "size": 12.0,
+      "weight": "medium",
+      "tracking": -1.0
     }
   ],
   "items": [

@@ -4,7 +4,7 @@ import AppKit
 import CoreText
 import Foundation
 
-struct Variant: Decodable { let name: String; let size: Double; let weight: String; let tracking: Double?; let maxWidth: Double?; let tighten: Bool? }
+struct Variant: Decodable { let name: String; let size: Double; let weight: String; let tracking: Double?; let maxWidth: Double? }
 struct Item: Decodable { let id: String; let text: String }
 struct Spec: Decodable { let scale: Double; let variants: [Variant]; let items: [Item] }
 
@@ -32,59 +32,6 @@ for v in spec.variants {
             NSAttributedString.Key(kCTLanguageAttributeName as String): "ja",
         ]
         if let t = v.tracking { attrs[.kern] = CGFloat(t) }
-        // Optional: let the AppKit text system truncate (and tighten before truncating, like a UILabel
-        // with allowsDefaultTighteningForTruncation) inside a box maxWidth wide, text centered in the box.
-        if v.tighten == true, let mw = v.maxWidth {
-            let para = NSMutableParagraphStyle()
-            para.lineBreakMode = .byTruncatingTail
-            para.alignment = .center
-            para.allowsDefaultTighteningForTruncation = true
-            var tattrs = attrs
-            tattrs[.paragraphStyle] = para
-            let str = NSAttributedString(string: item.text, attributes: tattrs)
-            let full = CTLineCreateWithAttributedString(str)
-            var asc: CGFloat = 0
-            var desc: CGFloat = 0
-            var lead: CGFloat = 0
-            let fullW = CGFloat(CTLineGetTypographicBounds(full, &asc, &desc, &lead))
-            let w = CGFloat(mw)
-            let hPt: CGFloat = CGFloat(v.size) * 2.0 + pad * 2
-            let pw = Int(ceil((w + pad * 2) * s))
-            let ph = Int(ceil(hPt * s))
-            guard let tctx = CGContext(
-                data: nil, width: pw, height: ph, bitsPerComponent: 8, bytesPerRow: 0,
-                space: CGColorSpace(name: CGColorSpace.sRGB)!,
-                bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
-            ) else { continue }
-            tctx.scaleBy(x: s, y: s)
-            tctx.translateBy(x: 0, y: CGFloat(ph) / s)
-            tctx.scaleBy(x: 1, y: -1)
-            tctx.setAllowsAntialiasing(true)
-            tctx.setShouldAntialias(true)
-            tctx.setAllowsFontSmoothing(false)
-            tctx.setShouldSmoothFonts(false)
-            tctx.setAllowsFontSubpixelPositioning(true)
-            tctx.setShouldSubpixelPositionFonts(true)
-            let gctx = NSGraphicsContext(cgContext: tctx, flipped: true)
-            NSGraphicsContext.saveGraphicsState()
-            NSGraphicsContext.current = gctx
-            let box = NSRect(x: pad, y: pad, width: w, height: CGFloat(ph) / s - pad * 2)
-            str.draw(with: box, options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], context: nil)
-            NSGraphicsContext.restoreGraphicsState()
-            guard let timg = tctx.makeImage(),
-                  let tpng = NSBitmapImageRep(cgImage: timg).representation(using: .png, properties: [:])
-            else { continue }
-            try tpng.write(to: dir.appendingPathComponent(item.id + ".png"))
-            // The first baseline is taken to be asc below the top of the box (checked by fitting, not exact).
-            let tdesc: CGFloat = CGFloat(ph) / s - pad * 2 - asc
-            meta.append([
-                "id": item.id, "variant": v.name, "text": item.text,
-                "width": Double(w), "ascent": Double(asc), "descent": Double(tdesc),
-                "pad": Double(pad), "scale": spec.scale, "pixelWidth": pw, "pixelHeight": ph, "fonts": [String](),
-                "truncated": fullW > w, "fullWidth": Double(fullW),
-            ])
-            continue
-        }
         var line = CTLineCreateWithAttributedString(NSAttributedString(string: item.text, attributes: attrs))
         // Tail truncation with an ellipsis, like a one-line label that is too wide.
         var truncated = false
