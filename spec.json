@@ -17,12 +17,20 @@
   ],
   "items": [
     {
-      "id": "h4cdf3af190",
-      "text": "リストランテ"
+      "id": "h92a6cf430b",
+      "text": "Lumap"
     },
     {
-      "id": "h8096382b0d",
-      "text": "デリメイト"
+      "id": "h6002da166d",
+      "text": "道の駅めぐり"
+    },
+    {
+      "id": "hd3d6de5a6c",
+      "text": "LocoLog"
+    },
+    {
+      "id": "h9b52e90149",
+      "text": "旅あと"
     }
   ]
 }
